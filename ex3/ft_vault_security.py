@@ -7,7 +7,7 @@
 #   By: danicamp <danicamp@student.42porto.com>      +#+  +:+       +#+       #
 #                                                  +#+#+#+#+#+   +#+          #
 #   Created: 2026/07/06 13:23:47 by danicamp            #+#    #+#            #
-#   Updated: 2026/07/06 13:57:33 by danicamp           ###   ########.fr      #
+#   Updated: 2026/07/06 14:18:08 by danicamp           ###   ########.fr      #
 #                                                                             #
 # ########################################################################### #
 
@@ -16,6 +16,7 @@ def secure_archive(file_name: str,
                    content: str) -> tuple[bool, str]:
     resp: bool = False
     retorno: str = ""
+    print("=== Cyber Archives Security ===\n")
     if (action == 1):
         try:
             print(f"Using 'secure_archive' to write from a {file_name} file")
